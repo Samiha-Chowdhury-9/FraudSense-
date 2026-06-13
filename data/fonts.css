@@ -1,0 +1,25 @@
+@font-face {
+  font-family: G-Roboto-n4;
+  font-display: swap;
+  src: url('../data/fonts/roboto_v47_KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmTggvWl0Qn.ttf');
+}
+@font-face {
+  font-family: "G-Roboto Mono-n4";
+  font-display: swap;
+  src: url('../data/fonts/robotomono_v23_L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vqPQ--5Ip2sSQ.ttf');
+}
+@font-face {
+  font-family: G-Roboto-n9;
+  font-display: swap;
+  src: url('../data/fonts/roboto_v47_KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtammTggvWl0Qn.ttf');
+}
+@font-face {
+  font-family: G-Roboto-n5;
+  font-display: swap;
+  src: url('../data/fonts/roboto_v47_KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmTggvWl0Qn.ttf');
+}
+@font-face {
+  font-family: G-Roboto-n7;
+  font-display: swap;
+  src: url('../data/fonts/roboto_v47_KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammTggvWl0Qn.ttf');
+}
